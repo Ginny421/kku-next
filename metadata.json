@@ -1,0 +1,6 @@
+{
+  "name": "KKU NEXT",
+  "description": "Everyday AI companion for Khon Kaen University (KKU) students to plan their day, ask campus questions, write messages, and explain concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
